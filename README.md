@@ -52,7 +52,10 @@
 ### 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Swift Struct equivalent in Kotlin](https://medium.com/@firozansar/swift-struct-equivalent-in-kotlin-3c8fe80c5da5)
+- [The Compounding Cost of Intellectual Debt](https://medium.com/@firozansar/the-compounding-cost-of-intellectual-debt-59bd777d6f6d)
+- [Nobody Wants to Board a Pilotless Plane. Software Is No Different](https://medium.com/@firozansar/nobody-wants-to-board-a-pilotless-plane-software-is-no-different-0acf23e8dc92)
+- [The Local-First AI Router: Architecting Hybrid Cloud/On-Device Fallback Pipelines on Mobile](https://medium.com/@firozansar/the-local-first-ai-router-architecting-hybrid-cloud-on-device-fallback-pipelines-on-mobile-21e0e1226c6c)
+- [Did AI Just Break Internet Encryption? What the Riemann Hypothesis Breakthrough Really Means](https://medium.com/@firozansar/did-ai-just-break-internet-encryption-what-the-riemann-hypothesis-breakthrough-really-means-308a65a67fe6)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>More articles on <a href="https://medium.com/@firozansar">Medium →</a></sub>
