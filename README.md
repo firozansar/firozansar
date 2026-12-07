@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=210&section=header&text=Firoz%20Ansari&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Senior%20Software%20Engineer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Firoz Ansari — Senior Software Engineer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=210&section=header&text=Firoz%20Ansari&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Senior%20Software%20Engineer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Firoz Ansari — Senior Mobile Engineer" />
 
   <a href="https://www.firozansari.info/">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1200&color=0EA5E9&center=true&vCenter=true&width=620&height=42&lines=Android+%E2%80%A2+iOS+%E2%80%A2+Kotlin+Multiplatform;Open+Source+Contributor+%26+Technical+Writer;Polyglot+%E2%80%94+English%2C+French%2C+Hindi%2C+Bengali+%26+Urdu" alt="Typing animation summarizing Firoz Ansari's focus areas" />
@@ -26,7 +26,7 @@
 
 ### 👋 About Me
 
-> Senior Software Engineer focused on building clean, reliable mobile and cross-platform software, contributing to open source, and sharing engineering notes along the way.
+> Senior Mobile Engineer focused on building clean, reliable mobile and cross-platform software, contributing to open source, and sharing engineering notes along the way.
 
 | | |
 | :--- | :--- |
@@ -52,6 +52,8 @@
 ### 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Programming Is No Longer a Moat: What the WEF’s 2027 Jobs Report Really Means for Software Engineers and Tech Leaders](https://medium.com/@firozansar/programming-is-no-longer-a-moat-what-the-wefs-2027-jobs-report-really-means-for-software-0256147a32b4)
+- [The Great Encryption Scare: Is Crypto Facing an Existential Reckoning or Just Another Panic?](https://medium.com/@firozansar/the-great-encryption-scare-is-crypto-facing-an-existential-reckoning-or-just-another-panic-732041792d0a)
 - [The Compounding Cost of Intellectual Debt](https://medium.com/@firozansar/the-compounding-cost-of-intellectual-debt-59bd777d6f6d)
 - [Nobody Wants to Board a Pilotless Plane. Software Is No Different](https://medium.com/@firozansar/nobody-wants-to-board-a-pilotless-plane-software-is-no-different-0acf23e8dc92)
 - [The Local-First AI Router: Architecting Hybrid Cloud/On-Device Fallback Pipelines on Mobile](https://medium.com/@firozansar/the-local-first-ai-router-architecting-hybrid-cloud-on-device-fallback-pipelines-on-mobile-21e0e1226c6c)
