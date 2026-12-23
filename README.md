@@ -1,13 +1,16 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=210&section=header&text=Firoz%20Ansari&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Senior%20Software%20Engineer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Firoz Ansari — Senior Mobile Engineer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=210&section=header&text=Firoz%20Ansari&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Senior%20Mobile%20Engineer&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Firoz Ansari — Senior Mobile Engineer" />
 
-  <a href="https://www.firozansari.info/">
+  <a href="https://firozansar.com/?ref=github-profile">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1200&color=0EA5E9&center=true&vCenter=true&width=620&height=42&lines=Android+%E2%80%A2+iOS+%E2%80%A2+Kotlin+Multiplatform;Open+Source+Contributor+%26+Technical+Writer;Polyglot+%E2%80%94+English%2C+French%2C+Hindi%2C+Bengali+%26+Urdu" alt="Typing animation summarizing Firoz Ansari's focus areas" />
   </a>
 
   <p>
-    <a href="https://www.firozansari.info/" target="_blank" rel="noreferrer">
-      <img src="https://img.shields.io/badge/firozansari.info-0EA5E9?style=for-the-badge" alt="Personal Website" />
+    <a href="https://firozansar.com/?ref=github-profile" target="_blank" rel="noreferrer">
+      <img src="https://img.shields.io/badge/firozansar.com-Essays_%26_Writing-0EA5E9?style=for-the-badge" alt="Personal Website — Essays & Architecture Write-ups" />
+    </a>
+    <a href="https://www.firozansari.info/?ref=github-profile" target="_blank" rel="noreferrer">
+      <img src="https://img.shields.io/badge/firozansari.info-Projects_%26_Demos-1E3A8A?style=for-the-badge" alt="GitHub Pages — Projects, Demos & Docs" />
     </a>
     <a href="https://www.linkedin.com/in/firozansar/" target="_blank" rel="noreferrer">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
@@ -18,7 +21,10 @@
     <a href="https://github.com/firozansar/" target="_blank" rel="noreferrer">
       <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
-    </a>
+  </p>
+
+  <p>
+    <sub>✨ New essay: <a href="https://firozansar.com/post/abundance-rewards-scale-constraint-rewards-craft/?ref=github-profile"><strong>Abundance Rewards Scale. Constraint Rewards Craft.</strong></a> — read it on <a href="https://firozansar.com/?ref=github-profile">firozansar.com →</a></sub>
   </p>
 </div>
 
@@ -26,16 +32,15 @@
 
 ### 👋 About Me
 
-> Senior Mobile Engineer focused on building clean, reliable mobile and cross-platform software, contributing to open source, and sharing engineering notes along the way.
+> Senior Mobile Engineer focused on building clean, reliable mobile and cross-platform software, contributing to open source, and sharing engineering essays along the way.
 
 | | |
 | :--- | :--- |
+| **✍️ Publication** | Deep-dive essays, architecture write-ups, and full context on [firozansar.com](https://firozansar.com/?ref=github-profile) (also on [Medium](https://medium.com/@firozansar)) |
+| **🧰 Workshop** | Live demos, project docs, and open-source showcase on [firozansari.info](https://www.firozansari.info/?ref=github-profile) |
+| **👨‍💻 Projects** | Explore source code and repositories on [GitHub](https://github.com/firozansar/) |
 | **👀 Open Source** | Interested in contributing to open-source projects in **Android**, **iOS**, and **Kotlin Multiplatform** |
-| **👨‍💻 Projects** | Explore all of my repositories on [GitHub](https://github.com/firozansar/) |
 | **📄 Experience** | View my professional background on [LinkedIn](https://www.linkedin.com/in/firozansar/) |
-| **📝 Writing** | Sharing technical articles on [Medium](https://medium.com/@firozansar) |
-| **🔗 Website** | Learn more about my work at [firozansari.info](https://www.firozansari.info/) |
-| **⚡ Fun Fact** | I love learning languages — I speak **5 languages**: English, French, Hindi, Bengali, and Urdu |
 
 ---
 
@@ -49,9 +54,14 @@
 
 ---
 
-### 📝 Latest Blog Posts
+### 📝 Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Abundance Rewards Scale. Constraint Rewards Craft.](https://firozansar.com/post/abundance-rewards-scale-constraint-rewards-craft/?ref=github-profile)
+- [First Information Became Free. Now Execution Is Free. Neither Was Actually Free.](https://firozansar.com/post/first-information-became-free-now-execution-is-free-neither-was-actually-free/?ref=github-profile)
+- [Thermodynamics, Chess, and Why AI Can Prove What It Wouldn't Invent](https://firozansar.com/post/thermodynamics-chess-and-why-ai-can-prove-what-it-wouldnt-invent/?ref=github-profile)
+- [Before You Hand Your Inbox to an AI Agent, Ask a Roman Merchant](https://firozansar.com/post/before-you-hand-your-inbox-to-an-ai-agent-ask-a-roman-merchant/?ref=github-profile)
+- [Clean Architecture and clean living fail in the exact same way](https://firozansar.com/post/clean-architecture-and-clean-living-fail-in-the-exact-same-way/?ref=github-profile)
 - [Programming Is No Longer a Moat: What the WEF’s 2027 Jobs Report Really Means for Software Engineers and Tech Leaders](https://medium.com/@firozansar/programming-is-no-longer-a-moat-what-the-wefs-2027-jobs-report-really-means-for-software-0256147a32b4)
 - [The Great Encryption Scare: Is Crypto Facing an Existential Reckoning or Just Another Panic?](https://medium.com/@firozansar/the-great-encryption-scare-is-crypto-facing-an-existential-reckoning-or-just-another-panic-732041792d0a)
 - [The Compounding Cost of Intellectual Debt](https://medium.com/@firozansar/the-compounding-cost-of-intellectual-debt-59bd777d6f6d)
@@ -60,7 +70,9 @@
 - [Did AI Just Break Internet Encryption? What the Riemann Hypothesis Breakthrough Really Means](https://medium.com/@firozansar/did-ai-just-break-internet-encryption-what-the-riemann-hypothesis-breakthrough-really-means-308a65a67fe6)
 <!-- BLOG-POST-LIST:END -->
 
-<sub>More articles on <a href="https://medium.com/@firozansar">Medium →</a></sub>
+<br />
+
+> **Want the full story behind the code?** Read architecture write-ups and the complete writing archive on **[firozansar.com](https://firozansar.com/?ref=github-profile)**, or browse project demos and open-source docs at **[firozansari.info](https://www.firozansari.info/?ref=github-profile)**.
 
 ---
 
